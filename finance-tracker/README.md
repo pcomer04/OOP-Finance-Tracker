@@ -63,3 +63,25 @@ This is shown when keeping the `Reportable` functions separate from the `Account
 #### D - Dependency Inversion
 
 This is done by passing the `Reportable` objects to reporting functions instead of concrete `Account` classes.
+
+
+## Current Output
+Account Report - 1
+Balance: $148.00
+Transaction History:
+2025-08-16 | Paycheck             | $200.00
+2025-08-16 | Groceries            | $50.00
+2025-08-16 | Checking account fee | $2.00
+
+Account Report - 2
+Balance: $-5.60
+Transaction History:
+2025-08-16 | Paycheck             | $25.00
+2025-08-16 | Streaming Service    | $30.00
+2025-08-16 | Negative credit balance fee | $0.60
+
+Account Report - 3
+Balance: $517.50
+Transaction History:
+2025-08-16 | Paycheck             | $500.00
+2025-08-16 | Savings account interest | $17.50
